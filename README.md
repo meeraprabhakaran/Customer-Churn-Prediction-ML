@@ -2,8 +2,11 @@
 
 📌 Project Overview
 
-This project explores customer behavior using Machine Learning techniques to understand customer churn, predict monthly charges, and identify customer segments.
-The project uses the Telco Customer Churn dataset and applies classification, regression, and clustering algorithms to extract meaningful insights from customer data.
+Customer Churn Prediction is a Machine Learning project that analyzes customer data to identify customers who are likely to leave a company.
+
+The project applies multiple classification algorithms to predict customer churn, regression models for predictive analysis, and K-Means clustering to segment customers into groups.
+
+The main objective is to understand customer behavior, identify potential churn risks, and generate insights that can help businesses improve customer retention.
 
 🎯 Project Objectives
 
