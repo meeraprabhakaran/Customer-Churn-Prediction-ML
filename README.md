@@ -1,7 +1,5 @@
 Customer Churn Prediction & Customer Segmentation
 
-Segmentation
-
 📌 Project Overview
 
 This project explores customer behavior using Machine Learning techniques to understand customer churn, predict monthly charges, and identify customer segments.
