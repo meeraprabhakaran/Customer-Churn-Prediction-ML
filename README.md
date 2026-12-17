@@ -1,6 +1,6 @@
 # Customer Churn Prediction & Customer Segmentation
 
-📌 Project Overview
+## 📌 Project Overview
 
 Customer Churn Prediction is a Machine Learning project that analyzes customer data to identify customers who are likely to leave a company.
 
@@ -8,7 +8,7 @@ The project applies multiple classification algorithms to predict customer churn
 
 The main objective is to understand customer behavior, identify potential churn risks, and generate insights that can help businesses improve customer retention.
 
-🎯 Project Objectives
+## 🎯 Project Objectives
 
 - Predict whether a customer is likely to leave the company.
 - Estimate monthly customer charges using regression models.
@@ -16,7 +16,7 @@ The main objective is to understand customer behavior, identify potential churn 
 - Compare different machine learning algorithms.
 - Evaluate model performance using appropriate metrics.
 
-📂 Dataset Information
+## 📂 Dataset Information
 
 - Dataset: Telco Customer Churn
 - Total Records: 7,043 customers
@@ -26,7 +26,7 @@ The main objective is to understand customer behavior, identify potential churn 
 
 The dataset contains customer demographics, account information, subscribed services, contract details, and billing information.
 
-🛠️ Technologies & Libraries
+## 🛠️ Technologies & Libraries
 
 - Python
 - Google Colab
@@ -35,9 +35,9 @@ The dataset contains customer demographics, account information, subscribed serv
 - Matplotlib
 - Scikit-learn
 
-🔍 Project Workflow
+## 🔍 Project Workflow
 
-1. Data Cleaning & Preprocessing
+### 1. Data Cleaning & Preprocessing
 
 - Loaded and explored the dataset.
 - Checked data types and missing values.
@@ -48,7 +48,7 @@ The dataset contains customer demographics, account information, subscribed serv
 - Applied one-hot encoding.
 - Prepared features and target variables.
 
-2. Classification – Customer Churn Prediction
+### 2. Classification – Customer Churn Prediction
 
 Implemented and compared five classification algorithms:
 
@@ -69,7 +69,7 @@ Evaluation metrics:
 - F1-score
 - Confusion Matrix
 
-3. Regression – Monthly Charges Prediction
+### 3. Regression – Monthly Charges Prediction
 Implemented four regression algorithms to predict monthly customer charges.
 
 | Algorithm         | MAE    | R² Score |
@@ -87,7 +87,7 @@ Evaluation metrics:
 
 Best Recorded R² Score: Linear Regression (0.9989).
 
-4. Customer Segmentation – K-Means Clustering
+### 4. Customer Segmentation – K-Means Clustering
 Applied K-Means clustering to group customers based on:
 - Tenure
 - Total Charges
@@ -101,14 +101,14 @@ The model generated two customer segments:
 
 Visualized the customer segments using a scatter plot
 
-📊 Key Outcomes
+## 📊 Key Outcomes
 - Compared five classification algorithms for predicting customer churn.
 - Achieved 80.27% accuracy using Support Vector Classifier.
 - Evaluated four regression algorithms for monthly charge prediction.
 - Applied K-Means to identify two customer segments.
 - Practiced data preprocessing, feature engineering, model training, and evaluation.
 
-🚀 Future Improvements
+## 🚀 Future Improvements
 - Perform hyperparameter tuning to improve model performance.
 - Address class imbalance in churn prediction.
 - Improve feature selection and preprocessing.
@@ -116,7 +116,7 @@ Visualized the customer segments using a scatter plot
 - Explore additional customer behavior patterns.
 - Develop a customer churn prediction dashboard.
 
-👩‍💻 Author
+## 👩‍💻 Author
 Meera Prabhakaran
 
 GitHub: @meeraprabhakaran
