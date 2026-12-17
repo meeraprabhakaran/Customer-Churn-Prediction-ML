@@ -69,7 +69,7 @@ Evaluation metrics:
 - F1-score
 - Confusion Matrix
 
-![algorithm comparison](./01algorithm_comparison.pnh)
+![algorithm_comparison](./01algorithm_comparison.png)
 
 ### 3. Regression – Monthly Charges Prediction
 Implemented four regression algorithms to predict monthly customer charges.
